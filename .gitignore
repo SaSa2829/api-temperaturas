@@ -1,0 +1,10 @@
+# Entornos virtuales
+venv/
+env/
+
+# Base de datos local (¡por seguridad!)
+db.sqlite3
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
